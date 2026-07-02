@@ -12,10 +12,10 @@ confF2 I don't see that config variable
 confF3 uhh, nice try %$cmd_user
 confF3 I don't think so
 
-dateS Lay off the RO %$cmd_user.  It's %$date
+dateS Lay off the game %$cmd_user.  It's %$date
 dateS What am I?  A clock?? (BTW it's %$date)
 
-expS Botting time : %$time\nBaseExp      : %$bExp %$percentBExp\nJobExp       : %$jExp %$percentJExp\nBaseExp/Hour : %$bExpPerHour %$percentBExpPerHour\nJobExp/Hour  : %$jExpPerHour %$percentJExpPerHour\nBase Levelup Time Estimation : %$bLvlUp\nJob Levelup Time Estimation  : %$jLvlUp\nDied : %$numDeaths
+expS Play time    : %$time\nBaseExp      : %$bExp %$percentBExp\nJobExp       : %$jExp %$percentJExp\nBaseExp/Hour : %$bExpPerHour %$percentBExpPerHour\nJobExp/Hour  : %$jExpPerHour %$percentJExpPerHour\nBase Levelup Time Estimation : %$bLvlUp\nJob Levelup Time Estimation  : %$jLvlUp\nDied : %$numDeaths
 expF Huh?
 expMonsterS1 No  Name                      Count
 expMonsterS2 %$killedMonsters

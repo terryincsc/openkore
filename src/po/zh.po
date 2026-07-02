@@ -8495,27 +8495,27 @@ msgstr "Console"
 
 #: ../Interface/Wx.pm:433
 msgid "&Pause Botting"
-msgstr "停止掛機"
+msgstr "暫停自動作業"
 
 #: ../Interface/Wx.pm:433
 msgid "Pause all automated botting activity"
-msgstr "暫停所有自動掛機"
+msgstr "暫停所有自動作業"
 
 #: ../Interface/Wx.pm:434
 msgid "&Manual Botting"
-msgstr "手動掛機"
+msgstr "手動模式"
 
 #: ../Interface/Wx.pm:434
 msgid "Pause automated botting and allow manual control"
-msgstr "暫停自動掛機並允許手動控制"
+msgstr "暫停自動作業並允許手動控制"
 
 #: ../Interface/Wx.pm:435
 msgid "&Automatic Botting"
-msgstr "自動掛機"
+msgstr "自動模式"
 
 #: ../Interface/Wx.pm:435
 msgid "Resume all automated botting activity"
-msgstr "恢復所有自動掛機活動"
+msgstr "恢復所有自動作業活動"
 
 #: ../Interface/Wx.pm:437
 msgid "Copy Last 100 Lines of Text"

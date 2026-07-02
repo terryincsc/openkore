@@ -1,5 +1,5 @@
 # You shouldn't need to modify these variables
-# If you want to really mess up the bot, go ahead :)
+# If you want to really mess up the program, go ahead :)
 #
 # The value of each variable is reffered as "x".
 
